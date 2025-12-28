@@ -1,0 +1,18 @@
+REST API - JSON
+
+GET /users - List of all users - HTML document - done
+
+GET /api/users - List of all users - JSON document - done
+
+GET /api/users/1 - Get user with ID 1 - done
+GET /api/users/2 - Get user with ID 2 - done
+
+//  dynamic path parameters
+//  GET /api/users/:id - Get user with ID :id 
+//  ID - variable|dynamic
+
+POST /api/users - create new user
+
+PATCH /api/users/1 - Edit user with ID 1
+
+DELETE /api/users/1 - Delete user with ID 1

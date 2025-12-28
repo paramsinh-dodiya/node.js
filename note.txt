@@ -1,0 +1,66 @@
+node js is runtime environment of javascript.
+
+npm init -y  ==> Downlload package.json file
+npm i
+npm install
+mangosh
+npm i express
+npm i cookie-parser
+npm i uuid
+npm i ejs
+npm i shortid
+npm i nanoid
+npm i nodemonl
+npm i mongoose
+npm i jsonwebtoken
+
+
+==== Find ip of any website ====
+-- in terminal
+ping nameOfSite
+
+===== for install url packages =====
+npm i url
+
+===== for restart server automatically =====
+npm i nodemonl
+use || nodemon filename.js
+
+
+=====****** MongoDB ******=====
+- NoSQL database
+- Document Oriented Database
+- MongoDB Compass (GUI)
+- Mongo Shell (Command Line)
+- Mongoose (ODM)
+- Atlas (Cloud Database)
+- CRUD Operations
+- Validation
+- Relationships
+- Aggregation
+
+
+===== MongoDB Commands =====
+- show dbs
+- use <databaseName>
+- show collections
+- db.createCollection('collectionName')
+- db.collectionName.find()  
+- db.collectionName.insert()
+- db.collectionName.insertOne({key: 'value'})
+- db.collectionName.insertMany([{key: 'value1'}, {key: 'value2'}])
+- db.collectionName.remove({key: 'value'})
+
+===== Mongoose =====
+
+Schema - define the structure of document
+    Schema - Model
+    Using Model we can perform CRUD operations
+
+====================================
+- mongosh
+- show dbs
+- use short-url
+- show collections
+- db.urls.find({}) | db.users.find({})
+
